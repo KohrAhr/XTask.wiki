@@ -1,7 +1,9 @@
 Welcome to the XTask wiki!
 
 Q. What all these about?
+
 A. Just some C# WPF exercises, including
+
 
 + WPF DataGrid
 + Search in WPF DataGrid
